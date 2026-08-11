@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="EventFlow.API/EventFlow.API.csproj" />
+  <Project Path="EventFlow.Tests/EventFlow.Tests.csproj" />
+</Solution>
