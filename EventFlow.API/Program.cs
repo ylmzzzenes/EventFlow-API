@@ -22,7 +22,7 @@ public class Program
         if (string.IsNullOrWhiteSpace(jwtKey) || jwtKey.Length < 32)
         {
             throw new InvalidOperationException(
-                "Jwt:Key must be configured and at least 32 characters. Use appsettings.Development.json or environment variables.");
+                "Jwt:Key must be configured and at least 32 characters. Use user secrets (dotnet user-secrets) or the Jwt__Key environment variable.");
         }
 
         builder.Services.AddDbContext<ApplicationDbContext>(options =>
